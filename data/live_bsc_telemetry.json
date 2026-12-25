@@ -1,0 +1,177 @@
+{
+  "collected_at_utc": "2026-12-25T18:20:46.182669+00:00",
+  "rpc_endpoint": "https://bsc-dataseed.binance.org/",
+  "chain_id": 56,
+  "chain_name": "BNB Smart Chain Mainnet",
+  "block_range": {
+    "start": 141455449,
+    "end": 141455468,
+    "count": 20
+  },
+  "time_span_seconds": 8,
+  "avg_block_time_seconds": 0.421,
+  "gas_price_gwei": 0.05,
+  "total_transactions": 1425,
+  "tx_breakdown": {
+    "native_bnb_transfers": 186,
+    "erc20_direct_transfers": 203,
+    "erc20_approvals": 57,
+    "other_contract_calls": 979
+  },
+  "privacy_exposure_metrics": {
+    "public_direct_payment_txs": 389,
+    "public_direct_payment_pct": 27.3,
+    "unique_senders_exposed": 1008,
+    "unique_receivers_exposed": 421,
+    "repeat_senders_in_window": 145,
+    "repeat_counterparty_pairs": 100,
+    "known_stablecoin_direct_transfers": 173,
+    "round_number_stablecoin_transfers": 50,
+    "round_number_stablecoin_pct": 28.9,
+    "known_token_hits": {
+      "USDT": 172,
+      "USDC": 4,
+      "WBNB": 1
+    }
+  },
+  "anomapay_v2_benchmarks": {
+    "v1_typical_latency_sec": 26,
+    "v2_typical_latency_sec": 13,
+    "v2_gas_reduction_typical_pct": 35,
+    "v2_gas_reduction_max_pct": 60,
+    "bsc_tvl_usd_defillama": 3719202694,
+    "supported_tokens": [
+      "USDC",
+      "USDT",
+      "USDT0",
+      "ETH",
+      "XAUm",
+      "MON",
+      "STABLE",
+      "WBTC",
+      "XAN"
+    ]
+  },
+  "blocks": [
+    {
+      "number": 141455468,
+      "timestamp": 1798222831,
+      "tx_count": 78,
+      "gas_used": 17307882
+    },
+    {
+      "number": 141455467,
+      "timestamp": 1798222831,
+      "tx_count": 84,
+      "gas_used": 15822562
+    },
+    {
+      "number": 141455466,
+      "timestamp": 1798222831,
+      "tx_count": 68,
+      "gas_used": 16274312
+    },
+    {
+      "number": 141455465,
+      "timestamp": 1798222830,
+      "tx_count": 65,
+      "gas_used": 11083875
+    },
+    {
+      "number": 141455464,
+      "timestamp": 1798222830,
+      "tx_count": 70,
+      "gas_used": 12702812
+    },
+    {
+      "number": 141455463,
+      "timestamp": 1798222829,
+      "tx_count": 60,
+      "gas_used": 14201739
+    },
+    {
+      "number": 141455462,
+      "timestamp": 1798222829,
+      "tx_count": 66,
+      "gas_used": 12925074
+    },
+    {
+      "number": 141455461,
+      "timestamp": 1798222828,
+      "tx_count": 67,
+      "gas_used": 9238786
+    },
+    {
+      "number": 141455460,
+      "timestamp": 1798222828,
+      "tx_count": 98,
+      "gas_used": 22402293
+    },
+    {
+      "number": 141455459,
+      "timestamp": 1798222827,
+      "tx_count": 47,
+      "gas_used": 14900265
+    },
+    {
+      "number": 141455458,
+      "timestamp": 1798222827,
+      "tx_count": 87,
+      "gas_used": 13644071
+    },
+    {
+      "number": 141455457,
+      "timestamp": 1798222826,
+      "tx_count": 55,
+      "gas_used": 7414310
+    },
+    {
+      "number": 141455456,
+      "timestamp": 1798222826,
+      "tx_count": 61,
+      "gas_used": 10201821
+    },
+    {
+      "number": 141455455,
+      "timestamp": 1798222826,
+      "tx_count": 79,
+      "gas_used": 21833036
+    },
+    {
+      "number": 141455454,
+      "timestamp": 1798222825,
+      "tx_count": 27,
+      "gas_used": 3815706
+    },
+    {
+      "number": 141455453,
+      "timestamp": 1798222825,
+      "tx_count": 72,
+      "gas_used": 10651713
+    },
+    {
+      "number": 141455452,
+      "timestamp": 1798222824,
+      "tx_count": 57,
+      "gas_used": 11656628
+    },
+    {
+      "number": 141455451,
+      "timestamp": 1798222824,
+      "tx_count": 87,
+      "gas_used": 13186081
+    },
+    {
+      "number": 141455450,
+      "timestamp": 1798222823,
+      "tx_count": 106,
+      "gas_used": 15442278
+    },
+    {
+      "number": 141455449,
+      "timestamp": 1798222823,
+      "tx_count": 91,
+      "gas_used": 10152829
+    }
+  ]
+}
