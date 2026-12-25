@@ -1,5 +1,11 @@
 # ShieldLens for AnomaPay
 
+![Tests](https://img.shields.io/badge/tests-6%20passed-10b981) [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-f59e0b)](https://kentsmallt.github.io/shieldlens-anomapay/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> **Live Interactive App (Read-Only BSC Mainnet):** [https://kentsmallt.github.io/shieldlens-anomapay/](https://kentsmallt.github.io/shieldlens-anomapay/)
+
+![ShieldLens Live App Preview](visuals/00_shieldlens_app_preview.png)
+
 > **Onchain Privacy Made Easy on BNB Smart Chain** — Built for the **BNB Chain Privacy Hackathon (AnomaPay Track — $10,000 USD)**.
 
 ShieldLens is a zero-cost, strictly read-only privacy exposure scanner, live BNB Smart Chain telemetry dashboard, and interactive **AnomaPay V2** shielding simulator powered by the **Anoma Resource Machine (ARM)**.
@@ -17,6 +23,10 @@ Most BNB Chain users don't realize how much financial history a single ERC-20 `t
 | Round-Number Stablecoin Transfers | **50 (28.9%)** | Human-chosen invoice/salary fingerprints |
 
 **AnomaPay V2** (live on BNB Smart Chain) eliminates this leakage with **~13-second shielded transactions (2× faster than V1)**, **35%–60% less gas** (~$0.004/tx at 0.05 gwei), **Passkey sign-in**, **Pay-by-Link**, and **gas abstraction** (pay fees in USDT/USDC).
+
+### Live BSC Privacy Exposure Telemetry
+
+![BSC Privacy Exposure Telemetry](visuals/01_bsc_privacy_exposure_telemetry.png)
 
 ## Features
 1. **Live BSC Mainnet Privacy Exposure Scanner (`index.html`)**: Paste any BSC `0x...` address to query live read-only JSON-RPC (`eth_getBalance`, `eth_getTransactionCount`, USDT/USDC `balanceOf`) and compute a transparent 0–100 exposure score + **Before vs. After AnomaPay V2** leakage reduction.
